@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "owner": "apps/component-demo",
+  "inputs": [
+    {
+      "path": "requirejs.html",
+      "bytes": 2826,
+      "sha256": "44f77fc653e3c3e00864daf0038026ec63fc8244e419ef3b9eda858dd011867d"
+    },
+    {
+      "path": "src/locale.ts",
+      "bytes": 7865,
+      "sha256": "78337cde0da1a6908f3cabde81100f5cc385975b943876e3474e450259c1cca5"
+    },
+    {
+      "path": "licenses/requirejs-2.3.7.txt",
+      "bytes": 1904,
+      "sha256": "4e51314366fce8914fde48ccd4d52255d37f5fcb72e00fe0dccbc6cbb6682bc9"
+    }
+  ]
+}

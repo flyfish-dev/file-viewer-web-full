@@ -1,6 +1,6 @@
 {
   "name": "@file-viewer/web-full",
-  "version": "3.3.3",
+  "version": "3.3.4",
   "private": false,
   "type": "module",
   "description": "Browser-native file preview for Vanilla JS / Pure Web with the Full renderer preset and self-hosted runtime assets.",
@@ -66,37 +66,37 @@
     "verify:github-258": "npm exec --yes --package playwright@1.61.1 --package requirejs@2.3.7 -- node scripts/verify-github-258.mjs"
   },
   "dependencies": {
-    "@file-viewer/assets-cad": "3.3.3",
-    "@file-viewer/assets-design": "3.3.3",
-    "@file-viewer/assets-drawing": "3.3.3",
-    "@file-viewer/core": "3.3.3",
-    "@file-viewer/preset-all": "3.3.3",
-    "@file-viewer/renderer-3d": "3.3.3",
-    "@file-viewer/renderer-archive": "3.3.3",
-    "@file-viewer/renderer-cad": "3.3.3",
-    "@file-viewer/renderer-data": "3.3.3",
-    "@file-viewer/renderer-drawing": "3.3.3",
-    "@file-viewer/renderer-epub": "3.3.3",
-    "@file-viewer/renderer-eda": "3.3.3",
-    "@file-viewer/renderer-email": "3.3.3",
-    "@file-viewer/renderer-geo": "3.3.3",
-    "@file-viewer/renderer-image": "3.3.3",
-    "@file-viewer/renderer-media": "3.3.3",
-    "@file-viewer/renderer-mindmap": "3.3.3",
-    "@file-viewer/renderer-ofd": "3.3.3",
-    "@file-viewer/renderer-pdf": "3.3.3",
-    "@file-viewer/renderer-presentation": "3.3.3",
-    "@file-viewer/renderer-spreadsheet": "3.3.3",
-    "@file-viewer/renderer-text": "3.3.3",
-    "@file-viewer/renderer-typst": "3.3.3",
-    "@file-viewer/renderer-word": "3.3.3",
-    "@file-viewer/web": "3.3.3",
-    "@file-viewer/renderer-hangul": "3.3.3",
-    "@file-viewer/renderer-iwork": "3.3.3",
-    "@file-viewer/renderer-wordperfect": "3.3.3"
+    "@file-viewer/assets-cad": "3.3.4",
+    "@file-viewer/assets-design": "3.3.4",
+    "@file-viewer/assets-drawing": "3.3.4",
+    "@file-viewer/core": "3.3.4",
+    "@file-viewer/preset-all": "3.3.4",
+    "@file-viewer/renderer-3d": "3.3.4",
+    "@file-viewer/renderer-archive": "3.3.4",
+    "@file-viewer/renderer-cad": "3.3.4",
+    "@file-viewer/renderer-data": "3.3.4",
+    "@file-viewer/renderer-drawing": "3.3.4",
+    "@file-viewer/renderer-epub": "3.3.4",
+    "@file-viewer/renderer-eda": "3.3.4",
+    "@file-viewer/renderer-email": "3.3.4",
+    "@file-viewer/renderer-geo": "3.3.4",
+    "@file-viewer/renderer-image": "3.3.4",
+    "@file-viewer/renderer-media": "3.3.4",
+    "@file-viewer/renderer-mindmap": "3.3.4",
+    "@file-viewer/renderer-ofd": "3.3.4",
+    "@file-viewer/renderer-pdf": "3.3.4",
+    "@file-viewer/renderer-presentation": "3.3.4",
+    "@file-viewer/renderer-spreadsheet": "3.3.4",
+    "@file-viewer/renderer-text": "3.3.4",
+    "@file-viewer/renderer-typst": "3.3.4",
+    "@file-viewer/renderer-word": "3.3.4",
+    "@file-viewer/web": "3.3.4",
+    "@file-viewer/renderer-hangul": "3.3.4",
+    "@file-viewer/renderer-iwork": "3.3.4",
+    "@file-viewer/renderer-wordperfect": "3.3.4"
   },
   "devDependencies": {
-    "@file-viewer/capability-pdf-identity-repair": "3.3.3",
+    "@file-viewer/capability-pdf-identity-repair": "3.3.4",
     "@types/node": "^26.6.5",
     "esbuild": "^0.28.2",
     "typescript": "^6.0.3",
@@ -164,19 +164,19 @@
   "fileViewerPrivateBuildInputs": [
     {
       "name": "@file-viewer/capability-mermaid",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/capability-pdf-identity-repair",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/core",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/doc",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/docx",
@@ -184,123 +184,123 @@
     },
     {
       "name": "@file-viewer/eda-layout",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/eda-orcad",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/geometry-engine",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/pptx",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-3d",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-archive",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-cad",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-data",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-drawing",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-eda",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-email",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-epub",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-geo",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-hangul",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-image",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-iwork",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-media",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-mindmap",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-ofd",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-pdf",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-ppt",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-pptx",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-presentation",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-spreadsheet",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-text",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-typst",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-word",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/renderer-wordperfect",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/web",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@file-viewer/web-full",
-      "version": "3.3.3"
+      "version": "3.3.4"
     },
     {
       "name": "@flyfish-dev/cad-viewer",
