@@ -1,8 +1,8 @@
 [
   {
     "path": "vendor/design/THIRD_PARTY_NOTICES.md",
-    "bytes": 11451,
-    "sha256": "1b54aff0f85264a654649110a85c06433920739b8d55d14c211dd04803c0be7a"
+    "bytes": 11712,
+    "sha256": "4a5ada3ee83c75be79115b4ffd4056fca3b759b59629eaad7e33064402506b98"
   },
   {
     "path": "vendor/design/LICENSE.illustrator-pgf-MIT.txt",
@@ -21,8 +21,8 @@
   },
   {
     "path": "vendor/design/LICENSE.ag-psd-MIT.txt",
-    "bytes": 1205,
-    "sha256": "035430250509b801de02201d2f9bc9388a1220198f9276d38f4059df882e585c"
+    "bytes": 1449,
+    "sha256": "3907e1664a7d749644e33d1936ccad8c3d23df35277fca9ecec61146b46dc8fd"
   },
   {
     "path": "vendor/design/LICENSE.base64-js-MIT.txt",
@@ -41,13 +41,13 @@
   },
   {
     "path": "vendor/design/photoshop.worker.js",
-    "bytes": 379020,
-    "sha256": "3a8b04ff7c2b4d1d398a434b5dff284c33147854f00f9b8b34611ccca1d55556"
+    "bytes": 453483,
+    "sha256": "31ed56d75404f038c35ead3f660901fff1899ca863a5bc44b122768eadbb7caf"
   },
   {
     "path": "vendor/design/adobe-resource.worker.js",
-    "bytes": 339757,
-    "sha256": "3c94cc11eed0774b8c1a1041d51f4527099902d1fa4da25332068d3c37e40a83"
+    "bytes": 414246,
+    "sha256": "4228b8f21de76c4ad63d54511c65c3c7cd1b81cf31c9493d366dffc16710ee7e"
   },
   {
     "path": "vendor/design/LICENSE.xmldom-MIT.txt",
