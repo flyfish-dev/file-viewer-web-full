@@ -1,12 +1,12 @@
 {
   "name": "@file-viewer/renderer-cad",
-  "version": "3.3.7",
+  "version": "3.4.0",
   "license": "Apache-2.0",
   "scopeChain": [
     "@file-viewer/renderer-cad"
   ],
   "dependencies": {
-    "@file-viewer/core": "3.3.7",
+    "@file-viewer/core": "3.4.0",
     "@flyfish-dev/cad-viewer": "0.8.4"
   }
 }
