@@ -6,22 +6,22 @@ import { CAD_SOURCE_ARCHIVE_NAME, readCadCorrespondingSource, verifyCadPreferred
 // This immutable public snapshot was read back and cold-built on Linux ARM64.
 // The normal release verifier separately compares its canonical and actual Full runtimes.
 export const CAD_PUBLIC_CORRESPONDING_SOURCE = Object.freeze({
-  sourceCommit: '2911c5bf7a5e9c14a586a4a9e3f71742a0005cef',
-  url: 'https://codeload.github.com/flyfish-dev/file-viewer/tar.gz/2911c5bf7a5e9c14a586a4a9e3f71742a0005cef',
-  sha256: '94eedeb20f79fc0f0369fb38dfd130990cc074b6a22206e426d974d05d44ffdb',
-  bytes: 197274639,
-  buildDirectory: 'packages/build-support/cad-source-snapshots/3.4.0-filename-url-compat',
-  runtimeSha256: 'd3ff8e9db396cbea838f6ee808394f65585b3d4d5a688a93b88b2ab44c65a09d'
+  sourceCommit: '2c41fe871c4eaf59d88c086d344574ffa77e33f9',
+  url: 'https://codeload.github.com/flyfish-dev/file-viewer/tar.gz/2c41fe871c4eaf59d88c086d344574ffa77e33f9',
+  sha256: 'ea9cc6668f3197b44107d358fe0dad4b28f1dbd6e4daa05f8b8ffb4e38b2059d',
+  bytes: 205447317,
+  buildDirectory: 'packages/build-support/cad-source-snapshots/3.4.1',
+  runtimeSha256: '23d4006cd980e01dae5986ea38275e315942eaefc1f00eb5efd08937df5938b2'
 })
 
 // Native preferred sources are distinct from the File Viewer integration source.
 // Keep them in the common notice as well as the optional native asset layer:
 // the Full bundle includes owner JavaScript even when assets are separate deps.
 export const CAD_NATIVE_CORRESPONDING_SOURCES = Object.freeze([
-  Object.freeze({ name: '@flyfish-dev/cad-viewer 0.8.4',
-    url: 'https://codeload.github.com/flyfish-dev/cad-viewer/tar.gz/6721a3dbcd5027a31006029243c505c460a521c6',
-    sha256: '1de0f46746ccd832524c312e5760719941bbece19b693738d1bea408eee20434',
-    npm: Object.freeze({ name: '@flyfish-dev/cad-viewer', version: '0.8.4', integrity: 'sha512-o95aj+Tvy79VRPVbp3xeeIYQs+EkGwNfWPXbPy5B1ZR9v4ISmA7q7IUuTN5Js28bktLStf7tGjMO889zkBogFA==' }) }),
+  Object.freeze({ name: '@flyfish-dev/cad-viewer 0.8.5',
+    url: 'https://codeload.github.com/flyfish-dev/cad-viewer/tar.gz/af311b5597651fa408694836bb256cff970d401c',
+    sha256: '6cc0a7d236c1a0458066bb48077d1fe2721b7265536c1d6dc91d175a417e5204',
+    npm: Object.freeze({ name: '@flyfish-dev/cad-viewer', version: '0.8.5', integrity: 'sha512-NmO+EEq2399z2uaHK2d6H9wZ/p0uzBkXo2inwf9wdCU9dPqD0xCOAmtNAWBgE69mJ5JJPXFngx0EU8XyheLR0Q==' }) }),
   Object.freeze({ name: 'dwf-viewer 0.6.8',
     url: 'https://codeload.github.com/flyfish-dev/dwf-viewer/tar.gz/274e7c86af0c97c569176c43ff317e92b0e30584',
     sha256: 'e98577a7f4b5434d975d2e00c8560e3ba53e3890c89bb6f85c357709d630df7c',
@@ -31,17 +31,26 @@ export const CAD_NATIVE_CORRESPONDING_SOURCES = Object.freeze([
     sha256: 'af350d628535a2842262af5b49d50568b6dae62854667e13bb9f161b26c00431' })
 ])
 
+export function reviewedCadNativeSource(owner) {
+  const matches = CAD_NATIVE_CORRESPONDING_SOURCES.filter(source => source.name === owner)
+  assert.equal(matches.length, 1, `Expected one reviewed native source for ${owner}`)
+  const [{ url, sha256, npm }] = matches
+  if (npm) assert.equal(`${npm.name} ${npm.version}`, owner)
+  assert.match(url, /^https:\/\/codeload\.github\.com\/[\w.-]+\/[\w.-]+\/tar\.gz\/[a-f0-9]{40}$/)
+  assert.match(sha256, /^[a-f0-9]{64}$/)
+  return matches[0]
+}
+
 export const CAD_INTEGRATION_SOURCE = Object.freeze({
-  releaseVersion: '3.4.0',
-  sourceRevision: 'filename-url-compat',
-  sha256: '3faa8645e99d50b5ef8e8437f12b231b3086c3fc0443b93c1fd63f9d081d2340',
-  bytes: 482401,
-  files: 125,
-  runtimeBytes: 949628,
-  runtimeSha256: 'd3ff8e9db396cbea838f6ee808394f65585b3d4d5a688a93b88b2ab44c65a09d',
-  cadVersion: '0.8.4',
+  releaseVersion: '3.4.1',
+  sha256: '50af3e483180faf2dea22623daeae8cec7c9eedf4a335c21c9a2059df5e3c813',
+  bytes: 490239,
+  files: 129,
+  runtimeBytes: 851598,
+  runtimeSha256: '23d4006cd980e01dae5986ea38275e315942eaefc1f00eb5efd08937df5938b2',
+  cadVersion: '0.8.5',
   dwfVersion: '0.6.8',
-  url: 'https://codeload.github.com/flyfish-dev/file-viewer/tar.gz/2911c5bf7a5e9c14a586a4a9e3f71742a0005cef'
+  url: 'https://codeload.github.com/flyfish-dev/file-viewer/tar.gz/2c41fe871c4eaf59d88c086d344574ffa77e33f9'
 })
 
 export function cadIntegrationSourceNotice(releaseVersion) {
